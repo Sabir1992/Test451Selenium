@@ -1,0 +1,14 @@
+org\example\suite\TestSuite2.class
+org\example\test\Test.class
+org\example\pages\TestPage.class
+org\example\suite\TestSuite.class
+org\example\stepDefinitions\TestClass.class
+org\example\suite\MasterSuite.class
+org\example\configs\ConfigSetup.class
+org\example\runners\TestRunner.class
+org\example\stepDefinitions\TestStepDefinitions.class
+org\example\runners\TestRunner2.class
+org\example\test\UtilClasses.class
+org\example\configs\Hooks.class
+org\example\runners\TestNGRunner.class
+org\example\configs\DriverFactory.class
